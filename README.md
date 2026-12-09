@@ -81,29 +81,23 @@ No third-party JavaScript library or copied code snippet is used by `js/script.j
 
 ## Authors
 
-Add both students' full names before submission; names were not supplied in the project workspace.
-
 | Student | Full name |
 |---|---|
-| Student 1 | [Enter full name] |
-| Student 2 | [Enter full name] |
+| Student 1 | Ermira Rexhepi |
+| Student 2 | Suela Musliu |
 
-## Work division and commits
+## Work division
 
-Complete this table using each student's verified contributions and the corresponding commits from the final project repository. Do not include unverified work or commit references in the submitted copy.
-
-| Contributor | Actual implemented components | Corresponding commit SHA or link |
-|---|---|---|
-| [Student 1 full name] | [Describe verified work] | [Add verified commit SHA/link] |
-| [Student 2 full name] | [Describe verified work] | [Add verified commit SHA/link] |
-| Shared work | [Describe work actually completed jointly, or remove this row] | [Add verified commit SHA/link(s)] |
+| Contributor | Responsibilities |
+|---|---|
+| Ermira Rexhepi | HTML page structure and content across the site, including the home, collection, brands, services, and trade registration pages. |
+| Suela Musliu | CSS styling and responsive layouts, JavaScript interactions, and project documentation in this README. |
+| Shared work | Project planning, integrating the pages and features, and reviewing the finished site together. |
 
 ## Repository
 
-The GitHub repository URL and final submitted commit were not available in the workspace. Add verified details after the students confirm repository access and select the submitted commit.
-
-- **Repository URL:** [Add verified GitHub URL, or state that it is not published]
-- **Final submitted commit:** [Add verified commit URL or SHA]
+- **Repository URL:** [Ermiraa/glowkontor](https://github.com/Ermiraa/glowkontor)
+- **Latest commit:** `3acff082b42dff509291d0a329eb3b7d4a10f7a1` (Initial commit)
 
 ## AI use declaration
 
