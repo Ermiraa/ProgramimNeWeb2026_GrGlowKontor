@@ -102,8 +102,3 @@ No third-party JavaScript library or copied code snippet is used by `js/script.j
 ## AI use declaration
 
 OpenAI Codex, accessed through ChatGPT, assisted with project code and documentation. Assistance included HTML structure and content, CSS organization and responsive fixes, JavaScript functionality, SVG markup, and README editing. During follow-up audits, Codex-reviewed code was modified to consolidate styles, close mobile navigation after link selection, guard JavaScript features on pages where they are absent, and correct text encoding. Browser checks were run for JavaScript interactions and responsive layouts. This does not replace the students' own review of their submission.
-
-Students must review the final files themselves, make any changes they choose, and replace the placeholders below with an accurate record of their own work. Student review or authorship is not claimed here.
-
-- **Student review and modifications:** [Describe what each student personally reviewed, tested, or changed.]
-- **AI tools used by students independently, if any:** [Add details, or write "None" if accurate.]
