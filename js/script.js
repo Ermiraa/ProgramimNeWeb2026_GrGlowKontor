@@ -35,6 +35,10 @@ translations["Round Lab 1025 Dokdo Cream, 80 ml moisturizer jar"] = "Kremi 1025 
 translations["COSRX Advanced Snail 96 Mucin Power Essence, 100 ml bottle"] = "Esenca COSRX Advanced Snail 96 Mucin Power, shishe 100 ml";
 translations["Anua Heartleaf 77 Soothing Toner, 250 ml bottle"] = "Toniku qetësues Anua Heartleaf 77, shishe 250 ml";
 translations["Torriden DIVE IN Low Molecular Hyaluronic Acid Serum, 50 ml dropper bottle"] = "Serumi Torriden DIVE IN me acid hialuronik me peshë të ulët molekulare, shishe 50 ml me pipetë";
+translations["SKIN1004 Madagascar Centella Ampoule, 100 ml glass dropper bottle, shown as a real product example for the fictional Moru Atelier barrier-care concept"] = "Ampula Madagascar Centella e SKIN1004, shishe qelqi 100 ml me pipetë, si shembull produkti real për konceptin fiktiv Moru Atelier për kujdesin e barrierës së lëkurës";
+translations["Beauty of Joseon Glow Deep Serum with Rice and Alpha-Arbutin, 30 ml, shown as a real product example for the fictional Sori Skinworks radiance concept"] = "Serumi Glow Deep i Beauty of Joseon me oriz dhe Alpha-Arbutin, 30 ml, si shembull produkti real për konceptin fiktiv Sori Skinworks për shkëlqim";
+translations["Anua Heartleaf 77 Soothing Toner, 250 ml bottle, shown as a real product example for the fictional Namu Ritual botanical concept"] = "Toniku qetësues Anua Heartleaf 77, shishe 250 ml, si shembull produkti real për konceptin fiktiv botanik Namu Ritual";
+translations["Torriden DIVE IN Low Molecular Hyaluronic Acid Serum, 50 ml dropper bottle, shown as a real product example for the fictional Bada Formulary hydration concept"] = "Serumi Torriden DIVE IN me acid hialuronik me peshë të ulët molekulare, shishe 50 ml me pipetë, si shembull produkti real për konceptin fiktiv Bada Formulary për hidratim";
 
 const locale = sessionStorage.getItem("glowkontor-language") === "sq" ? "sq" : "en";
 function applyLanguage(language) {
