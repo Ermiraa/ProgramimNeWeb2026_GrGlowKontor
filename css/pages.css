@@ -130,8 +130,8 @@
 .product-card > img {
   width: 100%;
   height: 250px;
-  object-fit: cover;
-  background: #e5e2d6;
+  object-fit: contain;
+  background: #fff;
 }
 
 .catalogue .product-info {

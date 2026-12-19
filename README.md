@@ -11,7 +11,7 @@ The intended audience is independent beauty retailers, online stores, beauty pro
 - HTML5
 - CSS3, including Flexbox, CSS Grid, responsive media queries, and CSS custom properties
 - Vanilla JavaScript
-- Local SVG illustrations
+- Local product photographs and editorial SVG illustrations
 
 The project has no backend, database, framework, API, or build step. The registration form does not send or store data.
 
@@ -34,6 +34,12 @@ glow-kontor/
   brands.html
   services.html
   trade-registration.html
+    images/glow-deep-serum.png
+    images/madagascar-centella-ampoule.png
+    images/1025-dokdo-cream.jpg
+    images/advanced-snail-96-essence.png
+    images/heartleaf-77-soothing-toner.jpg
+    images/dive-in-serum-main.jpg
   css/
     style.css
     homepage.css
@@ -70,7 +76,7 @@ The same script also handles opening and closing the mobile navigation, includin
 
 | Resource | Source and use |
 |---|---|
-| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local SVG illustrations in the project, used for product and editorial imagery. They were created with AI-assisted SVG markup; no external image URL is loaded. Students should confirm attribution requirements with their course. |
+| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local AI-assisted SVG editorial illustrations used on the home hero, fictional brand concepts, and services page. |
 | Inter | Loaded from [Google Fonts](https://fonts.google.com/specimen/Inter); licensed under the [SIL Open Font License 1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt). |
 | Playfair Display | Loaded from [Google Fonts](https://fonts.google.com/specimen/Playfair+Display); licensed under the [SIL Open Font License 1.1](https://github.com/clauseggers/Playfair-Display/blob/master/OFL.txt). |
 | Glow Kontor visual reference | [glowkontor.eu](https://www.glowkontor.eu/) informed the requested visual direction. The academic project does not claim affiliation. |
@@ -79,18 +85,18 @@ The project contains no separate image license file. Confirm AI attribution and 
 
 ### Product photography review
 
-The product names below are displayed on `collection.html`; the first three are also featured on `index.html`. The image paths are local illustrations, not photographs of the listed products. Official product pages were checked to confirm product and variant identity. No permission or license to download and reuse their product photography was established, so no third-party photos were downloaded and the existing local files were left in place.
+The product names below are displayed on `collection.html`; the first three are also featured on `index.html`. Local product photos are linked from the official brand product pages and match the product names and sizes shown. The brands' image reuse terms were not cleared; these files are included at the user's direction despite that uncertainty. No creator-specific credit or permissive license was identified, so none is claimed.
 
-| Product | Brand | Current image (collection; homepage if shown) | Official product reference | Replacement decision |
+| Product | Brand | Local image | Original image URL / product page | Creator and license status |
 |---|---|---|---|---|
-| Glow Deep Serum : Rice + Alpha-Arbutin, 30 ml | Beauty of Joseon | `images/serum-bottle.svg`; `index.html` also uses this path | [Official product page](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | Replacement needed: current file is an illustration. Exact product confirmed, but photo reuse permission is unverified, so retained. |
-| Madagascar Centella Ampoule, 100 ml | SKIN1004 | `images/skincare-still-life.svg`; same path on `index.html` | [Official product page](https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule) | Replacement needed: current file is an illustration. Exact product confirmed, but photo reuse permission is unverified, so retained. |
-| 1025 Dokdo Cream, 80 ml | Round Lab | `images/skincare-still-life.svg`; `index.html` uses `images/serum-bottle.svg` | [Official product page](https://roundlab.com/products/1025-dokdo-cream) | Replacement needed: current files are illustrations. Exact product confirmed; terms require express written photo reuse permission, so retained. |
-| Advanced Snail 96 Essence, 100 ml | COSRX | `images/serum-bottle.svg` | [Official product page](https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original) | Replacement needed: current file is an illustration. Exact product confirmed; terms require prior content reuse consent, so retained. |
-| Heartleaf 77 Soothing Toner, 250 ml | Anua | `images/skincare-still-life.svg` | [Official product page](https://anua.com/products/heartleaf-77-soothing-toner) | Replacement needed: current file is an illustration. Exact product confirmed; terms reserve photo rights, so retained. |
-| Dive-In Low Molecular Hyaluronic Serum, 50 ml | Torriden | `images/serum-bottle.svg` | [Official product page](https://torriden.us/products/dive-in-serum) | Replacement needed: current file is an illustration. Exact product and size confirmed, but photo reuse permission is unverified, so retained. |
+| Glow Deep Serum : Rice + Alpha-Arbutin, 30 ml | Beauty of Joseon | `images/glow-deep-serum.png` (collection and home) | [Image](https://beautyofjoseon.com/cdn/shop/files/Untitled_design_-_2025-04-28T173106.372_61d6cf83-e4d7-4fbf-8c55-8c62304642ff.png?v=1777588874&width=2200) · [Product page](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | Brand: Beauty of Joseon; photographer not identified. No reuse license or permission verified. |
+| Madagascar Centella Ampoule, 100 ml | SKIN1004 | `images/madagascar-centella-ampoule.png` (collection and home) | [Image](https://www.skin1004.com/cdn/shop/files/skin1004-ampoule-serum-centella-ampoule-1246455500.png?v=1782787571&width=1445) · [Product page](https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule) | Brand: SKIN1004; photographer not identified. No reuse license or permission verified. |
+| 1025 Dokdo Cream, 80 ml | Round Lab | `images/1025-dokdo-cream.jpg` (collection and home) | [Image](https://roundlab.com/cdn/shop/files/1025-dokdo-cream-round-lab-1_66b8271b-613f-4510-82e8-b15abb0f1e37.jpg?v=1772849283&width=1946) · [Product page](https://roundlab.com/products/1025-dokdo-cream) | Brand: Round Lab; photographer not identified. Terms reserve image rights and require express written reuse permission; not verified. |
+| Advanced Snail 96 Essence, 100 ml | COSRX | `images/advanced-snail-96-essence.png` (collection) | [Image](https://www.cosrx.com/cdn/shop/files/Snail_96_Promo-Image-1_1024x1024.png?v=1763519441) · [Product page](https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original) | Brand: COSRX; photographer not identified. Terms require prior consent for reuse; not verified. |
+| Heartleaf 77 Soothing Toner, 250 ml | Anua | `images/heartleaf-77-soothing-toner.jpg` (collection) | [Image](https://anua.com/cdn/shop/files/anua-us-toner-heartleaf-77-soothing-toner-1239193744.jpg?v=1779181932&width=2000) · [Product page](https://anua.com/products/heartleaf-77-soothing-toner) | Brand: Anua; photographer not identified. Terms reserve image rights; reuse permission not verified. |
+| Dive-In Low Molecular Hyaluronic Serum, 50 ml | Torriden | `images/dive-in-serum-main.jpg` (collection) | [Image](https://torriden.us/cdn/shop/files/01_1.jpg?v=1797090495) · [Product page](https://torriden.us/products/dive-in-serum) | Brand: Torriden; photographer not identified. No reuse license or permission verified. |
 
-No third-party product photographs were added, so there are no downloaded-photo credits or image licenses to claim. For references to the reviewed restrictions, see the [Round Lab terms](https://roundlab.com/policies/terms-of-service), [COSRX terms](https://www.cosrx.com/policies/terms-of-service), and [Anua terms](https://anua.com/policies/terms-of-service).
+For references to the reviewed restrictions, see the [Beauty of Joseon terms](https://beautyofjoseon.com/pages/terms-and-conditions), [Round Lab terms](https://roundlab.com/policies/terms-of-service), [COSRX terms](https://www.cosrx.com/policies/terms-of-service), and [Anua terms](https://anua.com/policies/terms-of-service).
 
 The remaining SVGs on the home hero, fictional brand concepts, and services page are editorial illustrations for the academic concept, rather than photos claiming to depict one of the six named products; they remain unchanged.
 

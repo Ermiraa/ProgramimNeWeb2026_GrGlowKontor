@@ -29,6 +29,13 @@ const translations = {
   "For retailers & beauty professionals":"Për shitësit dhe profesionistët e bukurisë", "A thoughtful first step.":"Një hap i parë i menduar.", "Tell us about your business and what you are looking for. This demo form will show a summary on this page; it does not send or store your information.":"Na tregoni për biznesin tuaj dhe çfarë kërkoni. Ky formular demonstrues do të shfaqë një përmbledhje në këtë faqe; të dhënat tuaja nuk dërgohen apo ruhen.", "Trade access enquiry":"Kërkesë për akses tregtar", "Good products.":"Produkte cilësore.", "Made simpler.":"Më të thjeshta.", "Share a few details so we can shape a useful conversation around your business.":"Ndani disa hollësi që të mund të zhvillojmë një bisedë të dobishme për biznesin tuaj.", "Company name":"Emri i kompanisë", "Business email":"Email-i i biznesit", "Business type":"Lloji i biznesit", "Choose an option":"Zgjidhni një mundësi", "Independent retailer":"Shitës i pavarur", "Online store":"Dyqan online", "Beauty professional":"Profesionist/e i/e bukurisë", "Brand partner":"Partner marke", "Other business":"Biznes tjetër", "What are you looking for?":"Çfarë po kërkoni?", "Tell us about your store, market or product interests.":"Na tregoni për dyqanin, tregun ose interesat tuaja për produktet.", "Review enquiry ↗":"Shqyrto kërkesën ↗", "All fields are required. This is a front-end project demonstration.":"Të gjitha fushat janë të detyrueshme. Ky është demonstrim i ndërfaqes.",
 };
 
+translations["Beauty of Joseon Glow Deep Serum with Rice and Alpha-Arbutin, 30 ml"] = "Serumi Glow Deep i Beauty of Joseon me oriz dhe Alpha-Arbutin, 30 ml";
+translations["SKIN1004 Madagascar Centella Ampoule, 100 ml glass dropper bottle"] = "Ampula Madagascar Centella e SKIN1004, shishe qelqi 100 ml me pipetë";
+translations["Round Lab 1025 Dokdo Cream, 80 ml moisturizer jar"] = "Kremi 1025 Dokdo i Round Lab, kavanoz hidratues 80 ml";
+translations["COSRX Advanced Snail 96 Mucin Power Essence, 100 ml bottle"] = "Esenca COSRX Advanced Snail 96 Mucin Power, shishe 100 ml";
+translations["Anua Heartleaf 77 Soothing Toner, 250 ml bottle"] = "Toniku qetësues Anua Heartleaf 77, shishe 250 ml";
+translations["Torriden DIVE IN Low Molecular Hyaluronic Acid Serum, 50 ml dropper bottle"] = "Serumi Torriden DIVE IN me acid hialuronik me peshë të ulët molekulare, shishe 50 ml me pipetë";
+
 const locale = sessionStorage.getItem("glowkontor-language") === "sq" ? "sq" : "en";
 function applyLanguage(language) {
   const sq = language === "sq";
