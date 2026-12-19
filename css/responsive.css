@@ -110,8 +110,8 @@
     min-height: 72px;
     padding: 0 5%;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 40px auto;
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr) 40px auto auto;
+    gap: 8px;
   }
 
   .wordmark {
@@ -167,6 +167,12 @@
   .header-actions {
     gap: 0;
     justify-self: end;
+  }
+
+  .language-switcher {
+    justify-self: end;
+    gap: 4px;
+    font-size: 9px;
   }
 
   .header-actions .button {
