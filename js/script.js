@@ -38,6 +38,7 @@ translations["Torriden DIVE IN Low Molecular Hyaluronic Acid Serum, 50 ml droppe
 translations["Beauty of Joseon Glow Deep Serum with Rice and Alpha-Arbutin, 30 ml, matching the product name shown in the original illustration"] = "Serumi Glow Deep i Beauty of Joseon me oriz dhe Alpha-Arbutin, 30 ml, që përputhet me emrin e produktit në ilustrimin origjinal";
 translations["Illustrated botanical skincare bottles representing the fictional Sori Skinworks concept"] = "Ilustrim i produkteve botanike për kujdesin e lëkurës që paraqet konceptin fiktiv Sori Skinworks";
 translations["Illustrated Korean skincare bottles among leaves for the fictional Namu Ritual concept"] = "Ilustrim i produkteve koreane për kujdesin e lëkurës mes gjetheve për konceptin fiktiv Namu Ritual";
+translations["Studio photograph of green and cream skincare bottles among botanical leaves"] = "Fotografi në studio e shisheve të gjelbra dhe krem mes gjetheve botanike";
 
 const locale = sessionStorage.getItem("glowkontor-language") === "sq" ? "sq" : "en";
 function applyLanguage(language) {
