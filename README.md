@@ -77,6 +77,23 @@ The same script also handles opening and closing the mobile navigation, includin
 
 The project contains no separate image license file. Confirm AI attribution and licensing requirements with the course before submitting the SVGs.
 
+### Product photography review
+
+The product names below are displayed on `collection.html`; the first three are also featured on `index.html`. The image paths are local illustrations, not photographs of the listed products. Official product pages were checked to confirm product and variant identity. No permission or license to download and reuse their product photography was established, so no third-party photos were downloaded and the existing local files were left in place.
+
+| Product | Brand | Current image (collection; homepage if shown) | Official product reference | Replacement decision |
+|---|---|---|---|---|
+| Glow Deep Serum : Rice + Alpha-Arbutin, 30 ml | Beauty of Joseon | `images/serum-bottle.svg`; `index.html` also uses this path | [Official product page](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | Replacement needed: current file is an illustration. Exact product confirmed, but photo reuse permission is unverified, so retained. |
+| Madagascar Centella Ampoule, 100 ml | SKIN1004 | `images/skincare-still-life.svg`; same path on `index.html` | [Official product page](https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule) | Replacement needed: current file is an illustration. Exact product confirmed, but photo reuse permission is unverified, so retained. |
+| 1025 Dokdo Cream, 80 ml | Round Lab | `images/skincare-still-life.svg`; `index.html` uses `images/serum-bottle.svg` | [Official product page](https://roundlab.com/products/1025-dokdo-cream) | Replacement needed: current files are illustrations. Exact product confirmed; terms require express written photo reuse permission, so retained. |
+| Advanced Snail 96 Essence, 100 ml | COSRX | `images/serum-bottle.svg` | [Official product page](https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original) | Replacement needed: current file is an illustration. Exact product confirmed; terms require prior content reuse consent, so retained. |
+| Heartleaf 77 Soothing Toner, 250 ml | Anua | `images/skincare-still-life.svg` | [Official product page](https://anua.com/products/heartleaf-77-soothing-toner) | Replacement needed: current file is an illustration. Exact product confirmed; terms reserve photo rights, so retained. |
+| Dive-In Low Molecular Hyaluronic Serum, 50 ml | Torriden | `images/serum-bottle.svg` | [Official product page](https://torriden.us/products/dive-in-serum) | Replacement needed: current file is an illustration. Exact product and size confirmed, but photo reuse permission is unverified, so retained. |
+
+No third-party product photographs were added, so there are no downloaded-photo credits or image licenses to claim. For references to the reviewed restrictions, see the [Round Lab terms](https://roundlab.com/policies/terms-of-service), [COSRX terms](https://www.cosrx.com/policies/terms-of-service), and [Anua terms](https://anua.com/policies/terms-of-service).
+
+The remaining SVGs on the home hero, fictional brand concepts, and services page are editorial illustrations for the academic concept, rather than photos claiming to depict one of the six named products; they remain unchanged.
+
 No third-party JavaScript library or copied code snippet is used by `js/script.js`. The fictional brand portfolio, service descriptions, and sample wholesale details are project content, not real partnerships or offers.
 
 ## Authors
