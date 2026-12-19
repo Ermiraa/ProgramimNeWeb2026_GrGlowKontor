@@ -39,6 +39,7 @@ translations["Beauty of Joseon Glow Deep Serum with Rice and Alpha-Arbutin, 30 m
 translations["Illustrated botanical skincare bottles representing the fictional Sori Skinworks concept"] = "Ilustrim i produkteve botanike për kujdesin e lëkurës që paraqet konceptin fiktiv Sori Skinworks";
 translations["Illustrated Korean skincare bottles among leaves for the fictional Namu Ritual concept"] = "Ilustrim i produkteve koreane për kujdesin e lëkurës mes gjetheve për konceptin fiktiv Namu Ritual";
 translations["Studio photograph of green and cream skincare bottles among botanical leaves"] = "Fotografi në studio e shisheve të gjelbra dhe krem mes gjetheve botanike";
+translations["User-provided Glow Deep Serum advertisement showing an amber serum bottle and botanical leaves"] = "Reklamë e dhënë nga përdoruesi për Glow Deep Serum, me një shishe serumi ngjyrë qelibari dhe gjethe botanike";
 
 const locale = sessionStorage.getItem("glowkontor-language") === "sq" ? "sq" : "en";
 function applyLanguage(language) {

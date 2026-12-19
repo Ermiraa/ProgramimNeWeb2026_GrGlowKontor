@@ -41,6 +41,7 @@ glow-kontor/
     images/heartleaf-77-soothing-toner.jpg
     images/dive-in-serum-main.jpg
     images/homepage-skincare-edit.png
+    images/glow-deep-serum-advertisement.png
   css/
     style.css
     homepage.css
@@ -77,8 +78,9 @@ The same script also handles opening and closing the mobile navigation, includin
 
 | Resource | Source and use |
 |---|---|
-| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local AI-assisted SVG editorial illustrations used for fictional brand concepts and the services page. |
+| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local AI-assisted SVG editorial illustrations used for fictional brand concepts. |
 | `images/homepage-skincare-edit.png` | User-provided homepage hero image. The hero heading and photo index remain overlaid by the existing HTML. |
+| `images/glow-deep-serum-advertisement.png` | User-provided services page hero image. The heading and photo index remain overlaid by the existing HTML. |
 | Inter | Loaded from [Google Fonts](https://fonts.google.com/specimen/Inter); licensed under the [SIL Open Font License 1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt). |
 | Playfair Display | Loaded from [Google Fonts](https://fonts.google.com/specimen/Playfair+Display); licensed under the [SIL Open Font License 1.1](https://github.com/clauseggers/Playfair-Display/blob/master/OFL.txt). |
 | Glow Kontor visual reference | [glowkontor.eu](https://www.glowkontor.eu/) informed the requested visual direction. The academic project does not claim affiliation. |
