@@ -2,7 +2,7 @@
 
 ## Project overview
 
-Glow Kontor is a fictional premium Korean skincare wholesale concept for the European retail market. The website introduces the concept, presents a sample collection and fictional brand portfolio, explains proposed retailer services, and demonstrates a trade registration enquiry form. It is an academic project; it does not represent a live distributor or real brand agreements.
+Glow Kontor is an academic premium Korean skincare wholesale concept for the European retail market. The website introduces the concept, presents a sample collection and curated portfolio of real brands, explains proposed retailer services, and demonstrates a trade registration enquiry form. It does not represent a live distributor or real brand agreements.
 
 The intended audience is independent beauty retailers, online stores, beauty professionals, and other businesses exploring a Korean skincare assortment. Product availability and wholesale prices are illustrative.
 
@@ -21,7 +21,7 @@ The project has no backend, database, framework, API, or build step. The registr
 |---|---|---|
 | Home | `index.html` | Introduces Glow Kontor and highlights selected products. |
 | Collection | `collection.html` | Shows six sample products with title search and favorites. |
-| Brands | `brands.html` | Presents four fictional skincare brand concepts and their focus. |
+| Brands | `brands.html` | Presents six established Korean skincare brands with accessible, interactive brand details. |
 | Services | `services.html` | Describes the wholesale service concept and partnership process. |
 | Trade Registration | `trade-registration.html` | Demonstrates an accessible, client-side trade enquiry form. |
 
@@ -78,7 +78,7 @@ The same script also handles opening and closing the mobile navigation, includin
 
 | Resource | Source and use |
 |---|---|
-| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local AI-assisted SVG editorial illustrations used for fictional brand concepts. |
+| `images/serum-bottle.svg`, `images/skincare-still-life.svg` | Local AI-assisted SVG editorial illustrations used on other project pages. |
 | `images/homepage-skincare-edit.png` | User-provided homepage hero image. The hero heading and photo index remain overlaid by the existing HTML. |
 | `images/glow-deep-serum-advertisement.png` | User-provided services page hero image. The heading and photo index remain overlaid by the existing HTML. |
 | Inter | Loaded from [Google Fonts](https://fonts.google.com/specimen/Inter); licensed under the [SIL Open Font License 1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt). |
@@ -87,13 +87,28 @@ The same script also handles opening and closing the mobile navigation, includin
 
 The project contains no separate image license file. Confirm AI attribution and licensing requirements with the course before submitting the SVGs.
 
+### Brands page
+
+`brands.html` presents ROUND LAB, ANUA, COSRX, BEAUTY OF JOSEON, SKIN1004, and TORRIDEN. Selecting a card opens an accessible native dialog with a short brand profile, cited official brand information, and three product links. The dialog supports the close button, backdrop click, Escape, and focus return. Product images are local files already used elsewhere in this project; each is shown only with its matching brand and product.
+
+| Brand | Official brand information / product source | Local image used |
+|---|---|---|
+| ROUND LAB | [Our Story](https://roundlab.com/pages/our-story), [1025 Dokdo Cleanser](https://roundlab.com/products/1025-dokdo-cleanser), [Birch Moisturizing Sunscreen](https://roundlab.com/products/birch-moisturizing-uv-sunscreen) | `images/1025-dokdo-cream.jpg` |
+| ANUA | [Our Ingredients](https://anua.com/pages/our-ingredients), [Heartleaf 77 Toner](https://anua.com/products/heartleaf-77-soothing-toner), [Heartleaf Cleansing Oil](https://anua.com/products/heartleaf-pore-control-cleansing-oil-200ml) | `images/heartleaf-77-soothing-toner.jpg` |
+| COSRX | [Advanced Snail collection](https://www.cosrx.com/collections/snail-mucin), [Advanced Snail 96 Essence](https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original) | `images/advanced-snail-96-essence.png` |
+| BEAUTY OF JOSEON | [About the brand](https://beautyofjoseon.com/pages/about-beauty-of-joseon), [Relief Sun](https://beautyofjoseon.com/products/relief-sun-rice-probiotics), [Glow Deep Serum](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | `images/glow-deep-serum.png` |
+| SKIN1004 | [Madagascar Centella Ampoule](https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule), [Hyalu-Cica Sun Serum](https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum) | `images/madagascar-centella-ampoule.png` |
+| TORRIDEN | [Official site](https://torriden.com/), [DIVE-IN Serum](https://torriden.com/products/dive-in-serum) | `images/dive-in-serum-main.jpg` |
+
+The official product imagery remains subject to each rights holder’s terms. No separate image reuse permission was verified. Brand inclusion on this academic project does not claim an authorized distribution relationship.
+
 ### Product photography review
 
-The product names below are displayed on `collection.html`; the first three are also featured on `index.html`. Local product photos are linked from the official brand product pages and match the product names and sizes shown. The brands' image reuse terms were not cleared; these files are included at the user's direction despite that uncertainty. No creator-specific credit or permissive license was identified, so none is claimed. The Moru Atelier and Bada Formulary cards on `brands.html` use this exact Glow Deep Serum photo because the product name was readable in their original illustration. The Sori Skinworks and Namu Ritual images remain illustrations: their visible text (“Seoul Botanical Care” and “Calm Centella”) did not match any exact skincare product found in search, and their concept brands are fictional.
+The product names below are displayed on `collection.html`; the first three are also featured on `index.html`. Local product photos are linked from the official brand product pages and match the product names and sizes shown. The brands' image reuse terms were not cleared; no reuse permission is claimed.
 
 | Product | Brand | Local image | Original image URL / product page | Creator and license status |
 |---|---|---|---|---|
-| Glow Deep Serum : Rice + Alpha-Arbutin, 30 ml | Beauty of Joseon | `images/glow-deep-serum.png` (collection, home, Moru Atelier and Bada Formulary concept cards) | [Image](https://beautyofjoseon.com/cdn/shop/files/Untitled_design_-_2025-04-28T173106.372_61d6cf83-e4d7-4fbf-8c55-8c62304642ff.png?v=1777588874&width=2200) · [Product page](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | Brand: Beauty of Joseon; photographer not identified. No reuse license or permission verified. |
+| Glow Deep Serum : Rice + Alpha-Arbutin, 30 ml | Beauty of Joseon | `images/glow-deep-serum.png` (collection, home, and brand card) | [Image](https://beautyofjoseon.com/cdn/shop/files/Untitled_design_-_2025-04-28T173106.372_61d6cf83-e4d7-4fbf-8c55-8c62304642ff.png?v=1777588874&width=2200) · [Product page](https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin) | Brand: Beauty of Joseon; photographer not identified. No reuse license or permission verified. |
 | Madagascar Centella Ampoule, 100 ml | SKIN1004 | `images/madagascar-centella-ampoule.png` (collection and home) | [Image](https://www.skin1004.com/cdn/shop/files/skin1004-ampoule-serum-centella-ampoule-1246455500.png?v=1782787571&width=1445) · [Product page](https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule) | Brand: SKIN1004; photographer not identified. No reuse license or permission verified. |
 | 1025 Dokdo Cream, 80 ml | Round Lab | `images/1025-dokdo-cream.jpg` (collection and home) | [Image](https://roundlab.com/cdn/shop/files/1025-dokdo-cream-round-lab-1_66b8271b-613f-4510-82e8-b15abb0f1e37.jpg?v=1772849283&width=1946) · [Product page](https://roundlab.com/products/1025-dokdo-cream) | Brand: Round Lab; photographer not identified. Terms reserve image rights and require express written reuse permission; not verified. |
 | Advanced Snail 96 Essence, 100 ml | COSRX | `images/advanced-snail-96-essence.png` (collection) | [Image](https://www.cosrx.com/cdn/shop/files/Snail_96_Promo-Image-1_1024x1024.png?v=1763519441) · [Product page](https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original) | Brand: COSRX; photographer not identified. Terms require prior consent for reuse; not verified. |
@@ -102,7 +117,7 @@ The product names below are displayed on `collection.html`; the first three are 
 
 For references to the reviewed restrictions, see the [Beauty of Joseon terms](https://beautyofjoseon.com/pages/terms-and-conditions), [Round Lab terms](https://roundlab.com/policies/terms-of-service), [COSRX terms](https://www.cosrx.com/policies/terms-of-service), and [Anua terms](https://anua.com/policies/terms-of-service).
 
-The remaining SVGs on the home hero, fictional brand concepts, and services page are editorial illustrations for the academic concept, rather than photos claiming to depict one of the six named products; they remain unchanged.
+The remaining SVGs on the home hero and services page are editorial illustrations for the academic concept; they remain unchanged.
 
 No third-party JavaScript library or copied code snippet is used by `js/script.js`. The fictional brand portfolio, service descriptions, and sample wholesale details are project content, not real partnerships or offers.
 

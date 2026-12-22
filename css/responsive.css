@@ -481,6 +481,25 @@
   }
 }
 
+@media (max-width: 700px) {
+  .brands-intro { padding-top: 53px; }
+  .brands-intro h1 { font-size: clamp(42px, 10vw, 58px); }
+  .brand-card-button > img { height: 230px; }
+  .brand-dialog { width: calc(100% - 18px); max-height: 92vh; }
+  .brand-detail-layout { grid-template-columns: minmax(0, 1fr); }
+  .brand-detail-visual { min-height: 0; padding: 18px 25px 12px; }
+  .brand-detail-visual img { height: 220px; }
+  .brand-detail-visual span { margin-top: 7px; }
+  .brand-detail-copy { padding: 26px 23px 30px; }
+  .brand-dialog-close { top: 10px; right: 10px; }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .brand-dialog { width: min(900px, calc(100% - 28px)); }
+  .brand-detail-copy { padding-right: 30px; padding-left: 30px; }
+  .brand-detail-visual img { height: 340px; }
+}
+
 @media (max-width: 380px) {
   .announcement {
     letter-spacing: 0;

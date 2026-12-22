@@ -345,7 +345,12 @@
   padding-left: 20px;
 }
 
-/* Fictional portfolio cards */
+/* Curated brand portfolio */
+.brands-intro { padding-top: 78px; padding-bottom: 25px; }
+.brands-intro h1 { margin: 20px 0; font: 400 clamp(45px, 6vw, 76px)/1.04 var(--serif); letter-spacing: -.045em; }
+.brands-intro h1 em { color: var(--olive); font-weight: 400; }
+.brands-intro > p:last-child { max-width: 530px; color: var(--muted); font-size: 12px; line-height: 1.85; }
+.brands-portfolio { padding-top: 58px; }
 .portfolio-section {
   padding-top: 90px;
   padding-bottom: 90px;
@@ -394,6 +399,44 @@
   border: 1px solid #e1e2d9;
   background: var(--surface);
 }
+
+.brand-card-button { display: block; padding: 0; color: inherit; cursor: pointer; font: inherit; text-align: left; transition: transform .25s ease, box-shadow .25s ease; }
+.brand-card-button:hover { transform: translateY(-3px); box-shadow: 0 14px 36px #28312312; }
+.brand-card-button:focus-visible { outline: 2px solid var(--olive); outline-offset: 4px; }
+.brand-card-button > img { height: 265px; object-fit: contain; padding: 18px; background: #f1f0e9; }
+.brand-card-copy { display: block; }
+.brand-card-copy strong { display: block; margin: 11px 0 9px; color: var(--ink); font: 400 27px/1.15 var(--serif); }
+.brand-card-description { min-height: 58px; max-width: 490px; display: block; margin: 0 0 16px; color: var(--muted); font-size: 11px; line-height: 1.8; }
+.brand-card-button .text-link { display: inline-block; }
+.brand-card:nth-child(2) .brand-card-copy { border-color: #a8977a; }
+.brand-card:nth-child(3) .brand-card-copy { border-color: #64745b; }
+.brand-card:nth-child(4) .brand-card-copy { border-color: #a3937b; }
+.brand-card:nth-child(5) .brand-card-copy { border-color: #78917e; }
+.brand-card:nth-child(6) .brand-card-copy { border-color: #8d9fa1; }
+
+.brand-dialog { width: min(980px, calc(100% - 32px)); max-width: none; max-height: min(88vh, 850px); padding: 0; overflow: auto; border: 0; background: var(--paper); color: var(--ink); box-shadow: 0 24px 90px #17201845; }
+.brand-dialog::backdrop { background: #182018a6; backdrop-filter: blur(3px); }
+.brand-dialog-inner { position: relative; min-height: 100%; }
+.brand-dialog-close { position: absolute; z-index: 2; top: 16px; right: 17px; width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: #f8f7f1e8; color: var(--ink); cursor: pointer; font-size: 25px; }
+.brand-dialog-content { min-height: 520px; }
+.brand-detail-layout { min-height: 520px; display: grid; grid-template-columns: .85fr 1.15fr; }
+.brand-detail-visual { min-height: 520px; padding: 28px; display: flex; align-items: center; justify-content: center; flex-direction: column; background: #eeeee5; }
+.brand-detail-visual img { width: 100%; height: 390px; object-fit: contain; }
+.brand-detail-visual span { align-self: flex-start; margin-top: 16px; color: var(--muted); font-size: 8px; letter-spacing: .14em; }
+.brand-detail-copy { padding: 52px 48px 42px; }
+.brand-detail-copy .eyebrow { margin: 0; }
+.brand-detail-copy h2 { margin: 15px 0; font: 400 clamp(32px, 4vw, 48px)/1.1 var(--serif); }
+.brand-detail-intro { color: var(--muted); font-size: 12px; line-height: 1.8; }
+.brand-detail-copy dl { margin: 22px 0; border-top: 1px solid var(--line); }
+.brand-detail-copy dl > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.brand-detail-copy dt { margin-bottom: 4px; color: var(--olive); font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.brand-detail-copy dd { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.brand-source { color: var(--muted); font-size: 9px; }
+.brand-source a, .brand-products a { color: #44533e; text-decoration: underline; text-underline-offset: 3px; }
+.brand-detail-copy h3 { margin: 24px 0 8px; font: 400 21px var(--serif); }
+.brand-products { margin: 0 0 23px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.brand-products li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 10px; line-height: 1.5; }
+.brand-products a { display: flex; justify-content: space-between; gap: 10px; }
 
 .brand-card > img {
   width: 100%;
